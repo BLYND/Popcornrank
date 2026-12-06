@@ -35542,14 +35542,19 @@
     "imdbRaw": 6.6,
     "imdb10": 66,
     "audienceAvg": 66,
-    "tomatometer": null,
+    "tomatometer": 64,
     "reviews": 194885,
     "runtime": "2h 37m",
-    "director": "",
-    "cast": [],
-    "synopsis": "",
+    "director": "Francis Lawrence",
+    "cast": [
+      "Rachel Zegler",
+      "Tom Blyth",
+      "Viola Davis"
+    ],
+    "synopsis": "Coriolanus Snow mentors and develops feelings for the female District 12 tribute during the 10th Hunger Games.",
     "posterGradient": "linear-gradient(135deg, #5e35b1 0%, #311b92 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZDk2YjNhYzEtYzg2ZC00OWEwLWJhYzgtMGUzMWVjNDFmYzI5XkEyXkFqcGc@._V1_QL75_UX380_CR0,12,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1445,
@@ -35562,19 +35567,19 @@
     "imdbRaw": 6.6,
     "imdb10": 66,
     "audienceAvg": 63,
-    "tomatometer": 64,
+    "tomatometer": 59,
     "reviews": 194418,
     "runtime": "1h 41m",
     "director": "Paul Michael Glaser",
     "cast": [
       "Arnold Schwarzenegger",
       "Maria Conchita Alonso",
-      "Yaphet Kotto",
-      "Richard Dawson"
+      "Yaphet Kotto"
     ],
-    "synopsis": "In the year 2019, America is a totalitarian state where the favorite television program is \"The Running Man\" -- a game show in which prisoners must run to freedom to avoid a brutal death. Having been made a scapegoat by the government, an imprisoned Ben Richards (Arnold Schwarzenegger) has the opportunity to make it back to the outside again by being a contestant on the deadly show, although the twisted host, Damon Killian (Richard Dawson), has no intention of letting him escape.",
+    "synopsis": "In a future dystopian America, a wrongfully accused and convicted policeman gets his shot at freedom when he's forced to participate in a TV game show where convicts called Runners must battle killers for their freedom.",
     "posterGradient": "linear-gradient(135deg, #00838f 0%, #004d40 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMDQwYzMwMDItYzFhZC00YjkzLTlmODAtMzg3NDFlNDhhZjYzXkEyXkFqcGc@._V1_QL75_UY562_CR4,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1446,
@@ -35594,12 +35599,12 @@
     "cast": [
       "Sean Gullette",
       "Mark Margolis",
-      "Ben Shenkman",
-      "Pamela Hart"
+      "Ben Shenkman"
     ],
-    "synopsis": "Numbers whiz Max Cohen (Sean Gullette) is stunted by psychological delusions of paranoia and debilitating headaches. He lives in a messy Chinatown apartment, where he tinkers with equations and his homemade, super-advanced computer. One day, however, Cohen encounters a mysterious number. Soon after reporting his discovery to his mentor (Mark Margolis) and to a religious friend (Ben Shenkman), he finds himself the target of ill-intentioned Wall Street agents bent on using the number for profit.",
+    "synopsis": "A paranoid mathematician searches for a key number that will unlock the universal patterns found in nature.",
     "posterGradient": "linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNWExNjZlZGQtYjIxMS00ZTAyLTkzMjktOWVlMDg0NTM2OTUxXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1447,
@@ -35617,14 +35622,14 @@
     "runtime": "2h 37m",
     "director": "Michael Mann",
     "cast": [
-      "Al Pacino",
       "Russell Crowe",
-      "Christopher Plummer",
-      "Diane Venora"
+      "Al Pacino",
+      "Christopher Plummer"
     ],
-    "synopsis": "After seeking the expertise of former \"Big Tobacco\" executive Jeffrey Wigand (Russell Crowe), seasoned TV producer Lowell Bergman (Al Pacino) suspects a story lies behind Wigand's reluctance to speak. As Bergman persuades Wigand to share his knowledge of industry secrets, the two must contend with the courts and the corporations that stand between them and exposing the truth. All the while, Wigand must struggle to maintain his family life amidst lawsuits and death threats.",
+    "synopsis": "A research chemist comes under personal and professional attack when he decides to appear in a 60 Minutes exposé on Big Tobacco.",
     "posterGradient": "linear-gradient(135deg, #188038 0%, #0d5323 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZGY3ZjEyODAtNjAwMC00ZTEwLTg3NDctYzMzYTZkMjBmZDQwXkEyXkFqcGc@._V1_QL75_UY562_CR6,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1448,
@@ -35637,14 +35642,19 @@
     "imdbRaw": 8.2,
     "imdb10": 82,
     "audienceAvg": 82,
-    "tomatometer": null,
+    "tomatometer": 98,
     "reviews": 194313,
     "runtime": "1h 29m",
-    "director": "",
-    "cast": [],
-    "synopsis": "",
+    "director": "Vittorio De Sica",
+    "cast": [
+      "Lamberto Maggiorani",
+      "Enzo Staiola",
+      "Lianella Carell"
+    ],
+    "synopsis": "In post-war Italy, a working-class man's bicycle is stolen, endangering his efforts to find work. He and his son set out to find it.",
     "posterGradient": "linear-gradient(135deg, #d93025 0%, #7f1d1d 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjIzMzAyMzg1Nl5BMl5BanBnXkFtZTgwMzMyNzk0MTE@._V1_QL75_UY562_CR5,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1449,
@@ -35657,19 +35667,19 @@
     "imdbRaw": 7.4,
     "imdb10": 74,
     "audienceAvg": 76.5,
-    "tomatometer": 90,
+    "tomatometer": 91,
     "reviews": 194275,
     "runtime": "1h 42m",
     "director": "Dean Parisot",
     "cast": [
       "Tim Allen",
       "Sigourney Weaver",
-      "Alan Rickman",
-      "Tony Shalhoub"
+      "Alan Rickman"
     ],
-    "synopsis": "The stars of a 1970s sci-fi show - now scraping a living through re-runs and sci-fi conventions - are beamed aboard an alien spacecraft. Believing the cast's heroic on-screen dramas are historical documents of real-life adventures, the band of aliens turn to the ailing celebrities for help in their quest to overcome the oppressive regime in their solar system.",
+    "synopsis": "The alumni cast of a space opera television series have to play their roles as the real thing when an alien race needs their help. However, they also have to defend both Earth and the alien race from a reptilian warlord.",
     "posterGradient": "linear-gradient(135deg, #e37400 0%, #7c2d12 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZmJkYmNhMGMtMDYyNC00ZDEyLWE2ZjAtYTg5OWViODJlNDdmXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1450,
@@ -35682,19 +35692,19 @@
     "imdbRaw": 6.8,
     "imdb10": 68,
     "audienceAvg": 64,
-    "tomatometer": 85,
+    "tomatometer": 86,
     "reviews": 194070,
     "runtime": "2h 19m",
     "director": "Terrence Malick",
     "cast": [
       "Brad Pitt",
       "Sean Penn",
-      "Jessica Chastain",
-      "Hunter McCracken"
+      "Jessica Chastain"
     ],
-    "synopsis": "In this highly philosophical film by acclaimed director Terrence Malick, young Jack (Hunter McCracken) is one of three brothers growing up as part of the O'Brien family in small-town Texas. Jack has a contentious relationship with his father (Brad Pitt), but gets along well with his beautiful mother (Jessica Chastain). As an adult, Jack (Sean Penn) struggles with his past and tries to make sense of his childhood, while also grappling with bigger existential issues.",
+    "synopsis": "The story of a family in Waco, Texas in 1956. The eldest son witnesses the loss of innocence and struggles with his parents' conflicting teachings.",
     "posterGradient": "linear-gradient(135deg, #5e35b1 0%, #311b92 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTMwNjQ0NjMzN15BMl5BanBnXkFtZTcwNjMxMTkyNA@@._V1_QL75_UY562_CR2,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1451,
@@ -35713,13 +35723,13 @@
     "director": "Stephen Norrington",
     "cast": [
       "Sean Connery",
-      "Naseeruddin Shah",
-      "Peta Wilson",
-      "Tony Curran"
+      "Stuart Townsend",
+      "Peta Wilson"
     ],
-    "synopsis": "A team of extraordinary figures culled from great adventure literature (including Alan Quatermain, vampiress Mina Harker from Dracula, the Invisible Man, Dr. Jekyll & Mr. Hyde, an American secret service agent named Sawyer, Captain Nemo, and Dorian Gray), are called to stop a villain intent on turning the nations of the world against one another.",
+    "synopsis": "In an alternate Victorian Age world, a group of famous contemporary fantasy, science fiction, and adventure characters team up on a secret mission.",
     "posterGradient": "linear-gradient(135deg, #00838f 0%, #004d40 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BYWY3NjI0ODMtMGEwMy00NzVjLWJlMjYtNTc1YTJkNmY2NGRhXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1452,
@@ -35735,16 +35745,16 @@
     "tomatometer": 39,
     "reviews": 193819,
     "runtime": "2h 01m",
-    "director": "Rowdy Herrington",
+    "director": "Doug Liman",
     "cast": [
-      "Patrick Swayze",
-      "Kelly Lynch",
-      "Sam Elliott",
-      "Ben Gazzara"
+      "Jake Gyllenhaal",
+      "Daniela Melchior",
+      "Conor McGregor"
     ],
-    "synopsis": "The Double Deuce is the meanest, loudest and rowdiest bar south of the Mason-Dixon Line, and Dalton (Patrick Swayze) has been hired to clean it up. He might not look like much, but the Ph.D.-educated bouncer proves he's more than capable -- busting the heads of troublemakers and turning the roadhouse into a jumping hot-spot. But Dalton's romance with the gorgeous Dr. Clay (Kelly Lynch) puts him on the bad side of cutthroat local big shot Brad Wesley (Ben Gazzara).",
+    "synopsis": "Ex-UFC fighter Dalton takes a job as a bouncer at a Florida Keys roadhouse, only to discover that this paradise is not all it seems.",
     "posterGradient": "linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BODVkYjlkM2UtNWVlMS00N2U1LTgxOTYtODlmNmE1YTgzMjczXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1453,
@@ -35762,14 +35772,14 @@
     "runtime": "1h 43m",
     "director": "Hayao Miyazaki",
     "cast": [
-      "Kirsten Dunst",
-      "Matthew Lawrence",
-      "Debbie Reynolds",
-      "Janeane Garofalo"
+      "Minami Takayama",
+      "Rei Sakuma",
+      "Mieko Nobusawa"
     ],
-    "synopsis": "In this anime feature, 13-year-old Kiki moves to a seaside town with her talking cat, Jiji, to spend a year alone, in accordance with her village's tradition for witches in training. After learning to control her broomstick, Kiki sets up a flying courier service and soon becomes a fixture in the community. But when the insecure young witch begins questioning herself and loses her magic abilities, she must overcome her self-doubt to get her powers back.",
+    "synopsis": "Along with her black cat Jiji, Kiki settles in a seaside town and starts a high-flying delivery service. Here begins her magical encounter with independence and responsibility, making lifelong friends and finding her place in the ...",
     "posterGradient": "linear-gradient(135deg, #188038 0%, #0d5323 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BOTFhYWI1NGUtZWFhZS00MTdkLWIzZTItMDBhNWNiZDNlMjYyXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1454,
@@ -35789,12 +35799,12 @@
     "cast": [
       "Leonardo DiCaprio",
       "Jeremy Irons",
-      "John Malkovich",
-      "Gérard Depardieu"
+      "John Malkovich"
     ],
-    "synopsis": "The former musketeer Athos (John Malkovich) swears vengeance after despotic King Louis XIV (Leonardo DiCaprio) causes the death of his son. Summoning his old comrades Porthos (Gérard Depardieu) and Aramis (Jeremy Irons), he hatches a plan to liberate a shackled prisoner rumored to be the king's twin brother, and then install him on the throne. But the three musketeers must also contend with their old friend D'Artagnan (Gabriel Byrne), who has remained in the king's service.",
+    "synopsis": "The cruel King Louis XIV of France has a secret twin brother whom he keeps imprisoned. Can the twin be substituted for the real king?",
     "posterGradient": "linear-gradient(135deg, #d93025 0%, #7f1d1d 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNDc4YWYzNzEtNWMwMC00Y2ZlLWEzZWEtZDcwYjcwYTE3Y2ZlXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1455,
@@ -35807,19 +35817,19 @@
     "imdbRaw": 6.3,
     "imdb10": 63,
     "audienceAvg": 71,
-    "tomatometer": 78,
+    "tomatometer": 76,
     "reviews": 193328,
     "runtime": "1h 54m",
-    "director": "Wes Craven",
+    "director": "Matt Bettinelli-Olpin, Tyler Gillett",
     "cast": [
-      "David Arquette",
       "Neve Campbell",
       "Courteney Cox",
-      "Drew Barrymore"
+      "David Arquette"
     ],
-    "synopsis": "The sleepy little town of Woodsboro just woke up screaming. There's a killer in their midst who's seen a few too many scary movies. Suddenly nobody is safe, as the psychopath stalks victims, taunts them with trivia questions, then rips them to bloody shreds. It could be anybody...",
+    "synopsis": "25 years after the original Woodsboro killings, a new Ghostface begins targeting teens connected to the town's dark past, drawing the final 3 survivors of the first attack back once more.",
     "posterGradient": "linear-gradient(135deg, #e37400 0%, #7c2d12 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMmE4ZmE5NTMtZTZmNi00YWZjLTk0MjYtOGViZDdhZWMyZmRmXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1456,
@@ -35832,14 +35842,19 @@
     "imdbRaw": 8,
     "imdb10": 80,
     "audienceAvg": 80,
-    "tomatometer": null,
+    "tomatometer": 92,
     "reviews": 193036,
     "runtime": "1h 38m",
-    "director": "",
-    "cast": [],
-    "synopsis": "",
+    "director": "Wong Kar-Wai",
+    "cast": [
+      "Maggie Cheung",
+      "Tony Leung Chiu-wai",
+      "Ping-Lam Siu"
+    ],
+    "synopsis": "Two neighbors form a strong bond after both suspect extramarital activities of their spouses. However, they agree to keep their bond platonic so as not to commit similar wrongs.",
     "posterGradient": "linear-gradient(135deg, #5e35b1 0%, #311b92 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BN2Q4NjllMDgtOTk2Zi00YzM1LWJmOTMtNmRiZDgyZGJmMjQzXkEyXkFqcGc@._V1_QL75_UX380_CR0,3,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1457,
@@ -35852,14 +35867,19 @@
     "imdbRaw": 6.3,
     "imdb10": 63,
     "audienceAvg": 63,
-    "tomatometer": null,
+    "tomatometer": 58,
     "reviews": 193012,
     "runtime": "2h 38m",
-    "director": "",
-    "cast": [],
-    "synopsis": "",
+    "director": "Ridley Scott",
+    "cast": [
+      "Joaquin Phoenix",
+      "Vanessa Kirby",
+      "Tahar Rahim"
+    ],
+    "synopsis": "An epic that details the chequered rise and fall of French Emperor Napoleon Bonaparte and his relentless journey to power through the prism of his addictive, volatile relationship with his wife, Josephine.",
     "posterGradient": "linear-gradient(135deg, #00838f 0%, #004d40 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZGQ1NGUxNDUtNjg3Yi00ZTZjLWIwOTUtNDBjYWY5ZjVmZGI4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1458,
@@ -35879,12 +35899,12 @@
     "cast": [
       "Anna Kendrick",
       "Blake Lively",
-      "Henry Golding",
-      "Eric Johnson"
+      "Henry Golding"
     ],
-    "synopsis": "Stephanie is a widowed, single mother who works as a vlogger in Connecticut. Her best friend, Emily, seems to have it all -- a successful career, a loving family and a glamorous lifestyle. When Emily mysteriously disappears one day, Stephanie launches her own investigation by digging into her friend's past -- and finding a few surprises along the way.",
+    "synopsis": "Stephanie, a single mother with a parenting vlog, befriends Emily, a secretive upper-class woman who has a child at the same elementary school as Stephanie's. When Emily goes missing, Stephanie takes it upon herself to investigate.",
     "posterGradient": "linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZmM4MGFkMTItNzI1ZS00ODZlLThjYjktMTQyYmQzM2M2M2Y3XkEyXkFqcGc@._V1_QL75_UX380_CR0,8,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1459,
@@ -35900,16 +35920,16 @@
     "tomatometer": 73,
     "reviews": 192788,
     "runtime": "1h 34m",
-    "director": "Robert Porter",
+    "director": "Rob Letterman, Conrad Vernon",
     "cast": [
-      "Seth Rogen",
-      "James Horan",
-      "David Kaye",
-      "Julie White"
+      "Reese Witherspoon",
+      "Rainn Wilson",
+      "Stephen Colbert"
     ],
-    "synopsis": "When a meteor full of space gunk transforms Susan Murphy (Reese Witherspoon) into a giant, the government renames her Ginormica and confines her to a secret compound with other monsters, like bug-headed Dr. Cockroach (Hugh Laurie). When an extraterrestrial robot lands on Earth and begins a rampage, Gen. W.R. Monger persuades the president to send Ginormica and her fellow monsters to battle the machine and save the planet.",
+    "synopsis": "A woman transformed into a giant after she is struck by a meteorite on her wedding day becomes part of a team of monsters sent in by the U.S. government to defeat an alien mastermind trying to take over Earth.",
     "posterGradient": "linear-gradient(135deg, #188038 0%, #0d5323 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTY0OTQ3MzE3MV5BMl5BanBnXkFtZTcwMDQyMzMzMg@@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1460,
@@ -35929,12 +35949,12 @@
     "cast": [
       "Robert De Niro",
       "Chazz Palminteri",
-      "Lillo Brancato Jr.",
-      "Francis Capra"
+      "Lillo Brancato"
     ],
-    "synopsis": "As he grows into a teenager on the streets of the Bronx in the socially turbulent 1960s, Calogero (Lillo Brancato) gets taken under the wing of neighborhood mobster Sonny (Chazz Palminteri). Sonny initiates the boy into the ways of gangland life, in direct conflict with his straight-arrow bus driver father (Robert De Niro). But when Calogero falls for his African-American classmate, Jane (Taral Hicks), the repercussions threaten the entire neighborhood.",
+    "synopsis": "An intense drama about a boy torn between his tough, hard-working father and a violent yet charismatic crime boss.",
     "posterGradient": "linear-gradient(135deg, #d93025 0%, #7f1d1d 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZTZiZWFjY2UtMDYzOS00N2JhLTk5YmYtMGQ1Yjk5ZWYzZjI4XkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1461,
@@ -35947,19 +35967,19 @@
     "imdbRaw": 6.2,
     "imdb10": 62,
     "audienceAvg": 56.5,
-    "tomatometer": 54,
+    "tomatometer": 56,
     "reviews": 192381,
     "runtime": "1h 36m",
     "director": "Ben Stiller",
     "cast": [
       "Jim Carrey",
       "Matthew Broderick",
-      "Leslie Mann",
-      "Jack Black"
+      "Leslie Mann"
     ],
-    "synopsis": "Oddball cable installer Chip Douglas (Jim Carrey) attempts to strike up a friendship with customer Steven Kovacs (Matthew Broderick) by offering him premium channels at no cost. When Steven rebuffs Chip's frequent need for companionship, Chip goes from a mildly eccentric acquaintance to a full-fledged psycho stalker. Though it's increasingly apparent to Steven that the cable guy is dangerous, convincing his friends, family and the authorities of that is another matter entirely.",
+    "synopsis": "A designer makes a grievous mistake when he rejects the friendship of a borderline cable guy.",
     "posterGradient": "linear-gradient(135deg, #e37400 0%, #7c2d12 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZjZiODE3ZTUtYTA0Yi00YjVmLTlhYTEtMzc3MDU1YmZjMWYxXkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1462,
@@ -35972,19 +35992,19 @@
     "imdbRaw": 7.6,
     "imdb10": 76,
     "audienceAvg": 80.5,
-    "tomatometer": 78,
+    "tomatometer": 80,
     "reviews": 192239,
     "runtime": "2h 15m",
     "director": "Spike Lee",
     "cast": [
       "Edward Norton",
       "Barry Pepper",
-      "Philip Seymour Hoffman",
-      "Rosario Dawson"
+      "Philip Seymour Hoffman"
     ],
-    "synopsis": "In New York City in the days following the September 11, 2001, terrorist attacks, Monty Brogan (Edward Norton) steels himself for a lengthy jail term. Brogan is a convicted drug dealer about to start a seven-year prison sentence, and his final hours of freedom are devoted to hanging out with his closest buddies (Philip Seymour Hoffman, Barry Pepper) and trying to prepare his girlfriend, Naturelle Riviera (Rosario Dawson), for his extended absence.",
+    "synopsis": "Cornered by the DEA, convicted New York drug dealer Montgomery Brogan reevaluates his life in the 24 remaining hours before facing a seven-year jail term.",
     "posterGradient": "linear-gradient(135deg, #5e35b1 0%, #311b92 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjg0OWI0ZjktZTM0My00NmI3LTkzNDEtYzJiODE1ODM0MDk3XkEyXkFqcGc@._V1_QL75_UY562_CR10,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1463,
@@ -35994,22 +36014,22 @@
     "decade": "2010s",
     "genre": "Action",
     "popcorn": 48,
-    "imdbRaw": 5.8,
-    "imdb10": 58,
-    "audienceAvg": 53,
-    "tomatometer": 36,
+    "imdbRaw": 5.7,
+    "imdb10": 57,
+    "audienceAvg": 52.5,
+    "tomatometer": 37,
     "reviews": 192042,
     "runtime": "1h 56m",
     "director": "Jonathan Liebesman",
     "cast": [
       "Aaron Eckhart",
-      "Ramon Rodríguez",
-      "Bridget Moynahan",
-      "Michael Peña"
+      "Michelle Rodriguez",
+      "Bridget Moynahan"
     ],
-    "synopsis": "For many years, humans have reported various UFO sightings around the world, fueling speculation about the existence of life on other worlds. In 2011, mankind learns the truth the hard way when alien invaders attack. One by one, the world's great cities fall, leaving Los Angeles as the battleground for humanity's last stand. It's up to a Marine staff sergeant (Aaron Eckhart) and his platoon to draw a line in the sand against a powerful enemy unlike any previously encountered.",
+    "synopsis": "A squad of U.S. Marines becomes the last line of defense against a global invasion.",
     "posterGradient": "linear-gradient(135deg, #00838f 0%, #004d40 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BOGI1MzU4MGMtYjY5MC00MDNjLWI3OTMtYjM5YzcwOTg5NWNmXkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1464,
@@ -36029,12 +36049,12 @@
     "cast": [
       "Jamie Lee Curtis",
       "Judy Greer",
-      "Andi Matichak",
-      "Will Patton"
+      "Andi Matichak"
     ],
-    "synopsis": "It's been 40 years since Laurie Strode survived a vicious attack from crazed killer Michael Myers on Halloween night. Locked up in an institution, Myers manages to escape when his bus transfer goes horribly wrong. Laurie now faces a terrifying showdown when the masked madman returns to Haddonfield, Ill. -- but this time, she's ready for him.",
+    "synopsis": "Laurie Strode confronts her long-time foe, Michael Myers, the masked figure who has haunted her since she narrowly escaped his killing spree on Halloween night four decades ago.",
     "posterGradient": "linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BY2FlMzdkZTMtN2MwOS00NjQzLTlkMGYtMTRiYWUxZjM2M2ZiXkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1465,
@@ -36047,19 +36067,19 @@
     "imdbRaw": 6.6,
     "imdb10": 66,
     "audienceAvg": 68.5,
-    "tomatometer": 66,
+    "tomatometer": 65,
     "reviews": 191829,
     "runtime": "1h 57m",
     "director": "Paul Feig",
     "cast": [
       "Sandra Bullock",
-      "Melissa McCarthy",
-      "Demian Bichir",
-      "Marlon Wayans"
+      "Michael McDonald",
+      "Melissa McCarthy"
     ],
-    "synopsis": "FBI Special Agent Sarah Ashburn (Sandra Bullock) is a methodical investigator with a long-standing reputation for excellence -- and arrogance. In contrast, foul-mouthed, hot-tempered detective Shannon Mullins (Melissa McCarthy) goes with her gut instincts and street smarts to remove criminals from the streets of Boston. Sparks fly when these polar opposites have to work together to capture a drug lord, but in the process, they become the last thing anyone expected -- buddies.",
+    "synopsis": "An uptight FBI Special Agent is paired with a foul-mouthed Boston cop to take down a ruthless drug lord.",
     "posterGradient": "linear-gradient(135deg, #188038 0%, #0d5323 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjA2MDQ2ODM3MV5BMl5BanBnXkFtZTcwNDUzMTQ3OQ@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1466,
@@ -36072,19 +36092,19 @@
     "imdbRaw": 7.2,
     "imdb10": 72,
     "audienceAvg": 73,
-    "tomatometer": 85,
+    "tomatometer": 86,
     "reviews": 191837,
     "runtime": "1h 37m",
-    "director": "John Musker",
+    "director": "Ron Clements, John Musker",
     "cast": [
-      "Jennifer Cody",
-      "Jim Cummings",
-      "Peter Bartlett",
-      "John Goodman"
+      "Anika Noni Rose",
+      "Keith David",
+      "Oprah Winfrey"
     ],
-    "synopsis": "Hardworking and ambitious, Tiana (Anika Noni Rose) dreams of one day opening the finest restaurant in New Orleans. Her dream takes a slight detour when she meets Prince Naveen (Bruno Campos), who has been turned into an amphibian by evil Dr. Facilier. Mistaking her for a princess and hoping to break the spell, Naveen plants a kiss on poor Tiana -- thereby turning her into a frog as well. The pair hop along on an adventure through the bayous to seek the help of a powerful voodoo priestess.",
+    "synopsis": "A waitress desperate to fulfill her dreams as a restaurant owner is set on a journey to turn a frog prince back into a human, but she has to face the same problem after she kisses him.",
     "posterGradient": "linear-gradient(135deg, #d93025 0%, #7f1d1d 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BOTE3YTExYTEtOTUxZC00OTM0LWJmYmItMDk5YjczNmIwNzA2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1467,
@@ -36097,19 +36117,19 @@
     "imdbRaw": 5.8,
     "imdb10": 58,
     "audienceAvg": 53,
-    "tomatometer": 22,
+    "tomatometer": 21,
     "reviews": 191798,
     "runtime": "1h 36m",
     "director": "Paul W.S. Anderson",
     "cast": [
       "Milla Jovovich",
       "Ali Larter",
-      "Kim Coates",
-      "Shawn Roberts"
+      "Wentworth Miller"
     ],
-    "synopsis": "In a world overrun with the walking dead, Alice (Milla Jovovich) continues her battle against Umbrella Corp., rounding up survivors along the way. Joined by an old friend, Alice and her group set out for a rumored safe haven in Los Angeles. Instead of sanctuary, they find the city overrun with zombies, and a trap about to spring.",
+    "synopsis": "Alice and her friends keep her promise to see Umbrella in Japan. After that, she continues her search for Arcadia, which leads her to LA, where she finds a small group of survivors trapped in a prison.",
     "posterGradient": "linear-gradient(135deg, #e37400 0%, #7c2d12 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNTgyZmNmNjctMTdlNC00NjEzLWIwZjAtYzRmNGQzYWIzOGFmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1468,
@@ -36129,12 +36149,12 @@
     "cast": [
       "Jonah Hill",
       "Russell Brand",
-      "Rose Byrne",
-      "Sean Combs"
+      "Elisabeth Moss"
     ],
-    "synopsis": "An ambitious executive at a record company, Aaron Green (Jonah Hill) gets what looks like an easy assignment: He must escort British rock legend Aldous Snow (Russell Brand) to L.A.'s Greek Theatre for the first stop on a lucrative comeback-concert tour. Snow, however, has different plans. Learning his true love is in California, the rocker vows to win her back before starting the tour, forcing Aaron to pull out all the stops to get Snow on stage in time.",
+    "synopsis": "A record company intern is hired to accompany out-of-control British rock star Aldous Snow to a concert at L.A.'s Greek Theater.",
     "posterGradient": "linear-gradient(135deg, #5e35b1 0%, #311b92 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjIyMzQ0MjExNV5BMl5BanBnXkFtZTcwMzkyMzgxMw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1469,
@@ -36154,12 +36174,12 @@
     "cast": [
       "Johnny Depp",
       "Martin Landau",
-      "Sarah Jessica Parker",
-      "Patricia Arquette"
+      "Sarah Jessica Parker"
     ],
-    "synopsis": "Because of his eccentric habits and bafflingly strange films, director Ed Wood (Johnny Depp) is a Hollywood outcast. Nevertheless, with the help of the formerly famous Bela Lugosi and a devoted cast and crew of show-business misfits who believe in Ed's off-kilter vision, the filmmaker is able to bring his oversize dreams to cinematic life. Despite a lack of critical or commercial success, Ed and his friends manage to create an oddly endearing series of extremely low-budget films.",
+    "synopsis": "Ambitious but troubled movie director Edward D. Wood Jr. tries his best to fulfill his dreams despite his lack of talent.",
     "posterGradient": "linear-gradient(135deg, #00838f 0%, #004d40 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BOWU4NzlkZGEtODNmYi00YTVhLWJhYjAtZjBkN2Q1Y2U5NjE4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1470,
@@ -36172,14 +36192,19 @@
     "imdbRaw": 7.3,
     "imdb10": 73,
     "audienceAvg": 73,
-    "tomatometer": null,
+    "tomatometer": 93,
     "reviews": 191242,
     "runtime": "1h 47m",
-    "director": "",
-    "cast": [],
-    "synopsis": "",
+    "director": "Paul Briggs, Don Hall, Carlos López Estrada",
+    "cast": [
+      "Kelly Marie Tran",
+      "Awkwafina",
+      "Gemma Chan"
+    ],
+    "synopsis": "In a realm known as Kumandra, a re-imagined Earth inhabited by an ancient civilization, a warrior named Raya is determined to find the last dragon.",
     "posterGradient": "linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BN2QzZTQ3MzktN2JiYS00MDEzLTgxMWQtZWFmMDI3NWFkZTY0XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1471,
@@ -36199,12 +36224,12 @@
     "cast": [
       "George Clooney",
       "Mark Wahlberg",
-      "Diane Lane",
-      "Karen Allen"
+      "John C. Reilly"
     ],
-    "synopsis": "Based on a true story, the film tells of the courageous men and women who risk their lives every working day, pitting their fishing boats and rescue vessels against the capricious forces of nature. Their worst fears are realized at sea on Halloween of 1991, when they are confronted by three raging weather fronts which unexpectedly collide to produce the greatest, fiercest storm in modern history -- \"The Perfect Storm.\"",
+    "synopsis": "An unusually intense storm pattern catches some commercial fishermen unaware and puts them in mortal danger.",
     "posterGradient": "linear-gradient(135deg, #188038 0%, #0d5323 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZmYyZjJiMTQtMzQyNi00ZjBkLTg4MjAtNWYxOWVlNmFlMGNhXkEyXkFqcGc@._V1_QL75_UX380_CR0,5,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1472,
@@ -36217,19 +36242,19 @@
     "imdbRaw": 6.5,
     "imdb10": 65,
     "audienceAvg": 65,
-    "tomatometer": 58,
+    "tomatometer": 60,
     "reviews": 191127,
     "runtime": "1h 33m",
     "director": "Todd Phillips",
     "cast": [
       "Breckin Meyer",
       "Seann William Scott",
-      "Amy Smart",
-      "Paulo Costanzo"
+      "Amy Smart"
     ],
-    "synopsis": "Josh (Breckin Meyer) videotapes his affair with another girl and accidentally mails it to his girlfriend. Discovering the mistake, he tows two of his college buddies -- and one not-so-eager kid who happens to own the car -- on a raucous 1,800-mile road trip from Ithaca, N.Y., to Austin, Texas, to save his lifelong romance.",
+    "synopsis": "Four college buddies embark on a road trip to retrieve an illicit tape mistakenly mailed to a female friend.",
     "posterGradient": "linear-gradient(135deg, #d93025 0%, #7f1d1d 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZmZhM2U0YTItYTdjOS00OTY5LTg5OTMtMjU2ZTcwMTU0MDdhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1473,
@@ -36242,19 +36267,19 @@
     "imdbRaw": 6.7,
     "imdb10": 67,
     "audienceAvg": 64,
-    "tomatometer": 60,
+    "tomatometer": 64,
     "reviews": 190869,
     "runtime": "1h 58m",
     "director": "Richard Donner",
     "cast": [
       "Mel Gibson",
       "Danny Glover",
-      "Joe Pesci",
-      "Rene Russo"
+      "Joe Pesci"
     ],
-    "synopsis": "Veteran police detective Roger Murtaugh (Danny Glover) is only days away from retiring when he and his tough partner, Martin Riggs (Mel Gibson), are roped into an important internal affairs case. Working with the beautiful, no-nonsense Sergeant Lorna Cole (Rene Russo) and aided by the shifty informant Leo Getz (Joe Pesci), Murtaugh and Riggs begin to close in on a black-market weapons operation involving corrupt cop and arms dealer Jack Travis (Stuart Wilson).",
+    "synopsis": "Martin Riggs and Roger Murtaugh pursue a former LAPD officer who uses his knowledge of police procedure and policies to steal and sell confiscated guns and ammunition to local street gangs.",
     "posterGradient": "linear-gradient(135deg, #e37400 0%, #7c2d12 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNDA3Zjc5NjYtODZiNy00Yjg3LTk0MWEtMDk3NDA4ZjU3YTY0XkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1474,
@@ -36267,14 +36292,19 @@
     "imdbRaw": 5.2,
     "imdb10": 52,
     "audienceAvg": 52,
-    "tomatometer": null,
+    "tomatometer": 31,
     "reviews": 190871,
     "runtime": "2h 18m",
-    "director": "",
-    "cast": [],
-    "synopsis": "",
+    "director": "Todd Phillips",
+    "cast": [
+      "Joaquin Phoenix",
+      "Lady Gaga",
+      "Brendan Gleeson"
+    ],
+    "synopsis": "Struggling with his dual identity, failed comedian Arthur Fleck meets the love of his life, Harley Quinn, while incarcerated at Arkham State Hospital.",
     "posterGradient": "linear-gradient(135deg, #5e35b1 0%, #311b92 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNTRlNmU1NzEtODNkNC00ZGM3LWFmNzQtMjBlMWRiYTcyMGRhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1475,
@@ -36287,19 +36317,19 @@
     "imdbRaw": 5.2,
     "imdb10": 52,
     "audienceAvg": 47.5,
-    "tomatometer": 15,
+    "tomatometer": 16,
     "reviews": 190857,
     "runtime": "2h 34m",
     "director": "Michael Bay",
     "cast": [
       "Mark Wahlberg",
       "Anthony Hopkins",
-      "Josh Duhamel",
-      "Laura Haddock"
+      "Josh Duhamel"
     ],
-    "synopsis": "Humans are at war with the Transformers, and Optimus Prime is gone. The key to saving the future lies buried in the secrets of the past and the hidden history of Transformers on Earth. Now, it's up to the unlikely alliance of inventor Cade Yeager, Bumblebee, an English lord and an Oxford professor to save the world.",
+    "synopsis": "A deadly threat from Earth's history reappears and a hunt for a lost artifact takes place between Autobots and Decepticons, while Optimus Prime encounters his creator in space.",
     "posterGradient": "linear-gradient(135deg, #00838f 0%, #004d40 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BYWNlNjU3ZTItYTY3Mi00YTU1LTk4NjQtYjQ3MjFiNjcyODliXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1476,
@@ -36312,19 +36342,19 @@
     "imdbRaw": 6.7,
     "imdb10": 67,
     "audienceAvg": 67,
-    "tomatometer": 71,
+    "tomatometer": 68,
     "reviews": 190755,
     "runtime": "1h 30m",
     "director": "Mark L. Lester",
     "cast": [
       "Arnold Schwarzenegger",
-      "Alyssa Milano",
       "Rae Dawn Chong",
       "Dan Hedaya"
     ],
-    "synopsis": "Retired Special Forces soldier John Matrix (Arnold Schwarzenegger) lives with daughter Jenny (Alyssa Milano) in isolation, but his privacy is disturbed by former commander Franklin Kirby (James Olson), who warns him that his fellow soldiers are getting killed one by one. After Kirby leaves, Jenny is kidnapped by former Latin American dictator Arius (Dan Hedaya), who wants Matrix to restore him to power. Instead, Matrix sets out to take down the rogue leader and rescue his daughter.",
+    "synopsis": "A retired Special Forces colonel tries to save his daughter, who was abducted by his former subordinate.",
     "posterGradient": "linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZjAyNTRiMTEtNzNlZS00YTZhLThmNzQtZjBkOWQ4N2Y4YjQzXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1477,
@@ -36337,19 +36367,19 @@
     "imdbRaw": 7.6,
     "imdb10": 76,
     "audienceAvg": 79.5,
-    "tomatometer": 92,
+    "tomatometer": 91,
     "reviews": 190680,
     "runtime": "1h 41m",
     "director": "Hayao Miyazaki",
     "cast": [
-      "Noah Cyrus",
-      "Yuria Nara",
-      "Cate Blanchett",
-      "Matt Damon"
+      "Tomoko Yamaguchi",
+      "Kazushige Nagashima",
+      "Yûki Amami"
     ],
-    "synopsis": "During a forbidden excursion to see the surface world, a goldfish princess encounters a human boy named Sosuke, who gives her the name Ponyo. Ponyo longs to become human, and as her friendship with Sosuke grows, she becomes more humanlike. Ponyo's father brings her back to their ocean kingdom, but so strong is Ponyo's wish to live on the surface that she breaks free, and in the process, spills a collection of magical elixirs that endanger Sosuke's village.",
+    "synopsis": "A five-year-old boy develops a relationship with Ponyo, a young goldfish princess who longs to become a human after falling in love with him.",
     "posterGradient": "linear-gradient(135deg, #188038 0%, #0d5323 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZDkzMzQ5ZmQtOTA3MC00MjhiLTk5M2UtNzk0MjEzZmVjN2UxXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1478,
@@ -36368,13 +36398,13 @@
     "director": "Dean Parisot",
     "cast": [
       "Bruce Willis",
-      "John Malkovich",
-      "Mary-Louise Parker",
-      "Helen Mirren"
+      "Helen Mirren",
+      "John Malkovich"
     ],
-    "synopsis": "Former CIA black-ops agent Frank Moses (Bruce Willis) and his old partner, Marvin Boggs (John Malkovich), are caught in the grip of retirement -- but that soon changes when a powerful Cold War weapon known as Nightshade resurfaces decades after its disappearance. With assassins hot on their trail, Frank and his team set out to find the one scientist (Anthony Hopkins) who can unravel the mystery of Nightshade and help them save themselves -- and the world.",
+    "synopsis": "Retired CIA agent Frank Moses reunites his unlikely team of elite operatives for a global quest to track down a missing portable nuclear device.",
     "posterGradient": "linear-gradient(135deg, #d93025 0%, #7f1d1d 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjI2ODQ4ODY3Nl5BMl5BanBnXkFtZTcwNTc2NzE1OQ@@._V1_QL75_UX380_CR0,16,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1479,
@@ -36392,14 +36422,14 @@
     "runtime": "1h 42m",
     "director": "Dan Scanlon",
     "cast": [
-      "Tom Holland (II)",
+      "Tom Holland",
       "Chris Pratt",
-      "Octavia Spencer",
       "Julia Louis-Dreyfus"
     ],
-    "synopsis": "Teenage elf brothers Ian and Barley embark on a magical quest to spend one more day with their late father. Like any good adventure, their journey is filled with cryptic maps, impossible obstacles and unimaginable discoveries. But when dear Mom finds out her sons are missing, she teams up with the legendary manticore to bring her beloved boys back home.",
+    "synopsis": "Teenage elf brothers Ian and Barley embark on a magical quest to spend one more day with their late father. Like any good adventure, their journey is filled with cryptic maps, impossible obstacles and unimaginable discoveries.",
     "posterGradient": "linear-gradient(135deg, #e37400 0%, #7c2d12 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BODYyM2I0YTItODA2MC00NDc0LTgyZmEtODM1MWQwZmY4YzY4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1480,
@@ -36412,14 +36442,19 @@
     "imdbRaw": 7.7,
     "imdb10": 77,
     "audienceAvg": 77,
-    "tomatometer": null,
+    "tomatometer": 97,
     "reviews": 190536,
     "runtime": "2h 00m",
-    "director": "",
-    "cast": [],
-    "synopsis": "",
+    "director": "Darius Marder",
+    "cast": [
+      "Riz Ahmed",
+      "Olivia Cooke",
+      "Paul Raci"
+    ],
+    "synopsis": "A drummer begins to experience hearing loss and fears for his music career.",
     "posterGradient": "linear-gradient(135deg, #5e35b1 0%, #311b92 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMWE5ZmYwNDEtYTYwMS00MTc0LTk2ZWItZTM1MjQ1ZDYzZGUzXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1481,
@@ -36432,19 +36467,19 @@
     "imdbRaw": 5.7,
     "imdb10": 57,
     "audienceAvg": 47,
-    "tomatometer": 39,
+    "tomatometer": 45,
     "reviews": 190521,
     "runtime": "1h 56m",
-    "director": "",
+    "director": "Wes Craven",
     "cast": [
-      "Roger L. Jackson",
-      "Eric Erath",
-      "D. K. Arredondo",
-      "Pete Anthony"
+      "David Arquette",
+      "Neve Campbell",
+      "Courteney Cox"
     ],
-    "synopsis": "In the final installment to this trilogy, a murdering spree begins to happen again; this time targeted toward the original Woodsboro survivors and those associated with the movie-inside a-movie, Stab 3. Sydney (Neve Campbell) must face the demons of her past to stop the killer(s).",
+    "synopsis": "In Hollywood, a new Ghostface starts killing the cast of Stab 3, a movie sequel whose previous movies were based on the Woodsboro and Windsor College killings. Forcing the survivors of those previous attacks to confront terror onc...",
     "posterGradient": "linear-gradient(135deg, #00838f 0%, #004d40 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMzc4MThjNDItNWIzYy00NjA5LWExMTAtNjAzZGQwZTViN2ZiXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1482,
@@ -36457,19 +36492,19 @@
     "imdbRaw": 7.4,
     "imdb10": 74,
     "audienceAvg": 79.5,
-    "tomatometer": 80,
+    "tomatometer": 81,
     "reviews": 190481,
     "runtime": "1h 40m",
     "director": "Jim Sharman",
     "cast": [
       "Tim Curry",
       "Susan Sarandon",
-      "Barry Bostwick",
-      "Richard O'Brien"
+      "Barry Bostwick"
     ],
-    "synopsis": "In this cult classic, sweethearts Brad (Barry Bostwick) and Janet (Susan Sarandon), stuck with a flat tire during a storm, discover the eerie mansion of Dr. Frank-N-Furter (Tim Curry), a transvestite scientist. As their innocence is lost, Brad and Janet meet a houseful of wild characters, including a rocking biker (Meat Loaf) and a creepy butler (Richard O'Brien). Through elaborate dances and rock songs, Frank-N-Furter unveils his latest creation: a muscular man named \"Rocky.\"",
+    "synopsis": "A rain-soaked couple take refuge in the castle of a transvestite mad scientist from outer space who is about to unveil his greatest creation.",
     "posterGradient": "linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BOTg2YzY5ZGYtNDk1My00N2Q2LWFhN2YtZWU5YTkzODIyZGRmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1483,
@@ -36482,19 +36517,19 @@
     "imdbRaw": 7.3,
     "imdb10": 73,
     "audienceAvg": 76.5,
-    "tomatometer": 97,
+    "tomatometer": 95,
     "reviews": 190414,
     "runtime": "1h 14m",
-    "director": "Clyde Geronimi",
+    "director": "Clyde Geronimi, Wilfred Jackson, Hamilton Luske",
     "cast": [
       "Ilene Woods",
-      "Eleanor Audley",
-      "Verna Felton",
-      "William Phipps"
+      "James MacDonald",
+      "Eleanor Audley"
     ],
-    "synopsis": "With a wicked stepmother (Eleanor Audley) and two jealous stepsisters (Rhoda Williams, Lucille Bliss) who keep her enslaved and in rags, Cinderella (Ilene Woods) stands no chance of attending the royal ball. When her fairy godmother (Verna Felton) appears and magically transforms her reality into a dream come true, Cinderella enchants the handsome Prince Charming at the ball, but must face the wrath of her enraged stepmother and sisters when the spell wears off at midnight.",
+    "synopsis": "When Cinderella's cruel stepmother prevents her from attending the Royal Ball, she gets some unexpected help from the lovable mice Gus and Jaq and from her Fairy Godmother.",
     "posterGradient": "linear-gradient(135deg, #188038 0%, #0d5323 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZWY3ZTM4YTUtZjg1OC00NjM2LTllMTItZjA4MGU0MzcwNjhkXkEyXkFqcGc@._V1_QL75_UY562_CR3,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1484,
@@ -36514,12 +36549,12 @@
     "cast": [
       "Mary Elizabeth Winstead",
       "Ryan Merriman",
-      "Kris Lemche",
-      "Alexz Johnson"
+      "Kris Lemche"
     ],
-    "synopsis": "Six years after a group of high-school students first cheated death, another teen (Mary Elizabeth Winstead) has a premonition that she and her friends will be involved in a horrifying roller-coaster accident. When the vision proves true, the student and her fellow survivors must deal with the repercussions of cheating the Grim Reaper.",
+    "synopsis": "Wendy Christensen and a group of teens who escaped a fatal roller-coaster crash face a bloody date with Death.",
     "posterGradient": "linear-gradient(135deg, #d93025 0%, #7f1d1d 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMzI3NzE0MmEtYmFjZC00NTJhLWI4OWUtNGRmNDEwNGU3NzM0XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1485,
@@ -36532,19 +36567,19 @@
     "imdbRaw": 7.2,
     "imdb10": 72,
     "audienceAvg": 76.5,
-    "tomatometer": 77,
+    "tomatometer": 80,
     "reviews": 189565,
     "runtime": "1h 37m",
     "director": "Sofia Coppola",
     "cast": [
       "Kirsten Dunst",
-      "James Woods",
-      "Kathleen Turner",
-      "Josh Hartnett"
+      "Josh Hartnett",
+      "James Woods"
     ],
-    "synopsis": "In an ordinary suburban house, on a lovely tree-lined street, in the middle of 1970s America, lived the five beautiful, dreamy Lisbon sisters, whose doomed fates indelibly marked the neighborhood boys who to this day continue to obsess over them. A story of love and repression, fantasy and terror, sex and death, memory and longing. It is at its core a mystery story: a heart-rending investigation into the impenetrable, life-altering secrets of American adolescence.",
+    "synopsis": "A group of male friends become obsessed with five mysterious sisters who are sheltered by their strict, religious parents in suburban Detroit in the mid 1970s.",
     "posterGradient": "linear-gradient(135deg, #e37400 0%, #7c2d12 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMmNhYTE5MjQtMzI2Ny00MDRhLWE4ZjAtYTg0YjNhNjZmMTVlXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1486,
@@ -36557,19 +36592,19 @@
     "imdbRaw": 5.5,
     "imdb10": 55,
     "audienceAvg": 41,
-    "tomatometer": 21,
+    "tomatometer": 20,
     "reviews": 189538,
     "runtime": "1h 44m",
     "director": "Scott Derrickson",
     "cast": [
       "Keanu Reeves",
       "Jennifer Connelly",
-      "Jaden Smith",
       "Kathy Bates"
     ],
-    "synopsis": "Klaatu (Keanu Reeves), an extraterrestrial visitor to planet Earth, becomes the herald of upheaval on a global scale. As the world's governments and scientists race to understand what is happening and how to stop it, Dr. Helen Benson (Jennifer Connelly) and her stepson come to understand the chilling ramifications behind Klaatu's statement that he is a \"friend to the Earth.\"",
+    "synopsis": "A remake of the 1951 classic science fiction film about an alien visitor and his giant robot counterpart who visit Earth.",
     "posterGradient": "linear-gradient(135deg, #5e35b1 0%, #311b92 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTI5NTg1MzU5Nl5BMl5BanBnXkFtZTcwMDU1ODMwMg@@._V1_QL75_UX380_CR0,3,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1487,
@@ -36589,12 +36624,12 @@
     "cast": [
       "Ethan Hawke",
       "Julie Delpy",
-      "Seamus Davey-Fitzpatrick",
-      "Jennifer Prior"
+      "Seamus Davey-Fitzpatrick"
     ],
-    "synopsis": "On the last night of their idyllic Greek vacation, longtime lovers Jesse (Ethan Hawke) and Celine (Julie Delpy) reminisce about their lives together and what different choices might have brought.",
+    "synopsis": "We meet Jesse and Celine nine years on in Greece. Almost two decades have passed since their first meeting on that train bound for Vienna.",
     "posterGradient": "linear-gradient(135deg, #00838f 0%, #004d40 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjA5NzgxODE2NF5BMl5BanBnXkFtZTcwNTI1NTI0OQ@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1488,
@@ -36607,19 +36642,19 @@
     "imdbRaw": 7,
     "imdb10": 70,
     "audienceAvg": 72.5,
-    "tomatometer": 91,
+    "tomatometer": 92,
     "reviews": 189267,
     "runtime": "1h 48m",
     "director": "Joel Edgerton",
     "cast": [
       "Jason Bateman",
       "Rebecca Hall",
-      "Joel Edgerton",
-      "David Denman"
+      "Joel Edgerton"
     ],
-    "synopsis": "When married couple Simon (Jason Bateman) and Robyn (Rebecca Hall) unexpectedly encounter Gordo (Joel Edgerton), an acquaintance from Simon's past, little do they know that their perfect lives will be thrown into a terrifying tailspin. At first, Simon doesn't recognize Gordo, but after a troubling series of uninvited encounters and mysterious gifts, a horrifying secret emerges. As Robyn learns what really happened between Simon and Gordo, she begins to question how well she knows her spouse.",
+    "synopsis": "A married couple, Simon and Robyn, run into Gordo, an old classmate. Things take a turn when Gordo begins to drop in unannounced at their house and inundates them with mysterious gifts.",
     "posterGradient": "linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BOTNlZmJiNGUtZGEwNC00MzE1LTkzNTItNGQ0NGRkYjhiYTNmXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1489,
@@ -36639,12 +36674,12 @@
     "cast": [
       "Michael Fassbender",
       "Kate Winslet",
-      "Seth Rogen",
-      "Katherine Waterston"
+      "Seth Rogen"
     ],
-    "synopsis": "With public anticipation running high, Apple Inc. co-founders Steve Jobs (Michael Fassbender) and Steve \"Woz\" Wozniak get ready to unveil the first Macintosh in 1984. Jobs must also deal with personal issues related to ex-girlfriend Chrisann Brennan and their young daughter Lisa. Eventually fired, Jobs launches NeXT Inc. and prepares to release a new computer model in 1988. Ten years later, Jobs is back at Apple Inc. and about to revolutionize the industry once again with the iMac.",
+    "synopsis": "Steve Jobs takes us behind the scenes of the digital revolution, to paint a portrait of the man at its epicenter. The story unfolds backstage at three iconic product launches, ending in 1998 with the unveiling of the iMac.",
     "posterGradient": "linear-gradient(135deg, #188038 0%, #0d5323 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjE0NTA2MTEwOV5BMl5BanBnXkFtZTgwNzg4NzU2NjE@._V1_QL75_UX380_CR0,20,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1490,
@@ -36657,19 +36692,19 @@
     "imdbRaw": 6.4,
     "imdb10": 64,
     "audienceAvg": 60.5,
-    "tomatometer": 22,
+    "tomatometer": 23,
     "reviews": 189170,
     "runtime": "2h 12m",
     "director": "Scott Waugh",
     "cast": [
       "Aaron Paul",
-      "Imogen Poots",
       "Dominic Cooper",
-      "Scott \"Kid Cudi\" Mescudi"
+      "Imogen Poots"
     ],
-    "synopsis": "Tobey Marshall (Aaron Paul), a mechanic, races muscle cars in an underground circuit. Struggling to keep his business afloat, he reluctantly partners with wealthy but treacherous Dino Brewster (Dominic Cooper). However, Dino frames Tobey for a crime that sends him to prison. Two years later, Tobey is out and bent on revenge; his only chance to take down Dino is to beat him in a high-stakes race. But to get there in time, he must successfully evade an army of cops and bounty hunters.",
+    "synopsis": "Fresh from prison, a street racer who was framed by a wealthy business associate joins a cross-country race with revenge in mind. His ex-partner, learning of the plan, places a massive bounty on his head as the race begins.",
     "posterGradient": "linear-gradient(135deg, #d93025 0%, #7f1d1d 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTQ3ODY4NzYzOF5BMl5BanBnXkFtZTgwNjI3OTE4MDE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1491,
@@ -36682,14 +36717,19 @@
     "imdbRaw": 6.3,
     "imdb10": 63,
     "audienceAvg": 63,
-    "tomatometer": null,
+    "tomatometer": 71,
     "reviews": 189137,
     "runtime": "1h 45m",
-    "director": "",
-    "cast": [],
-    "synopsis": "",
+    "director": "David Ayer",
+    "cast": [
+      "Jason Statham",
+      "Emmy Raver-Lampman",
+      "Bobby Naderi"
+    ],
+    "synopsis": "A former operative of a powerful organization embarks on a brutal campaign for vengeance.",
     "posterGradient": "linear-gradient(135deg, #e37400 0%, #7c2d12 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNzg3YjVmZGYtOTc5MC00MDdiLTllOTYtZWQ0ODQ1MmMyNTExXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1492,
@@ -36702,19 +36742,19 @@
     "imdbRaw": 6,
     "imdb10": 60,
     "audienceAvg": 47.5,
-    "tomatometer": 30,
-    "reviews": 188960,
+    "tomatometer": 29,
+    "reviews": 189164,
     "runtime": "2h 30m",
     "director": "Ridley Scott",
     "cast": [
       "Christian Bale",
-      "Ben Kingsley",
       "Joel Edgerton",
-      "John Turturro"
+      "Ben Kingsley"
     ],
-    "synopsis": "Egyptian Princes Moses (Christian Bale) and Ramses (Joel Edgerton) are raised together as brothers. When Ramses becomes pharaoh, Moses is his most-trusted adviser. However Moses soon discovers his Hebrew parentage, and Ramses banishes him to the desert -- often a death sentence. But God has a mission for Moses: Free the Israelites from slavery. Moses returns from exile and demands that Ramses let his people go, but the arrogant ruler is unmoved, leading to a battle of divine wills.",
+    "synopsis": "The defiant leader Moses rises up against Egyptian Pharaoh Ramses II, setting six hundred thousand slaves on a monumental journey of escape from Egypt and its terrifying cycle of deadly plagues.",
     "posterGradient": "linear-gradient(135deg, #5e35b1 0%, #311b92 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjI3MDY0NjkxNl5BMl5BanBnXkFtZTgwNTM3NTA0MzE@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1493,
@@ -36727,19 +36767,19 @@
     "imdbRaw": 8,
     "imdb10": 80,
     "audienceAvg": 86.5,
-    "tomatometer": 91,
+    "tomatometer": 90,
     "reviews": 188938,
     "runtime": "2h 01m",
     "director": "Sidney Lumet",
     "cast": [
-      "Peter Finch",
       "Faye Dunaway",
       "William Holden",
-      "Robert Duvall"
+      "Peter Finch"
     ],
-    "synopsis": "In this lauded satire, veteran news anchorman Howard Beale (Peter Finch) discovers that he's being put out to pasture, and he's none too happy about it. After threatening to shoot himself on live television, instead he launches into an angry televised rant, which turns out to be a huge ratings boost for the UBS network. This stunt allows ambitious producer Diana Christensen (Faye Dunaway) to develop even more outrageous programming, a concept that she takes to unsettling extremes.",
+    "synopsis": "A television network cynically exploits a deranged former anchor's ravings and revelations about mass media for its own profit, but finds that his message may be difficult to control.",
     "posterGradient": "linear-gradient(135deg, #00838f 0%, #004d40 100%)",
-    "posterUrl": ""
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BY2E4ZGJiNTMtZTAxZC00MmVlLWI1NjYtMGVhMjhkOGEwZDhjXkEyXkFqcGc@._V1_QL75_UX380_CR0,9,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   },
   {
     "id": 1494,
@@ -204194,5 +204234,80 @@
     "posterGradient": "linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%)",
     "posterUrl": "https://m.media-amazon.com/images/M/MV5BYTJmM2Q1YTMtZjQ1Yi00NGYzLTlhZWEtOTc1NGJkMjYzMTQ4XkEyXkFqcGc@._V1_QL75_UY562_CR11,0,380,562_.jpg",
     "lastHydrated": "2026-12-04"
+  },
+  {
+    "id": 8635,
+    "imdbId": "tt0060345",
+    "title": "How the Grinch Stole Christmas!",
+    "year": 1966,
+    "decade": "1960s",
+    "genre": "Animation",
+    "popcorn": 98,
+    "imdbRaw": 8.3,
+    "imdb10": 83,
+    "audienceAvg": 90.5,
+    "tomatometer": 83,
+    "reviews": 66716,
+    "runtime": "26m",
+    "director": "Chuck Jones, Ben Washam",
+    "cast": [
+      "Boris Karloff",
+      "June Foray",
+      "Dal McKennon"
+    ],
+    "synopsis": "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville.",
+    "posterGradient": "linear-gradient(135deg, #188038 0%, #0d5323 100%)",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZmQ3YWZhNDctY2JmOS00MTEwLTg4MjYtY2NmNjg2MzUzYzhmXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
+  },
+  {
+    "id": 8636,
+    "imdbId": "tt10364034",
+    "title": "Miraculous: Ladybug & Cat Noir, the Movie",
+    "year": 2023,
+    "decade": "2020s",
+    "genre": "Animation",
+    "popcorn": null,
+    "imdbRaw": 6.1,
+    "imdb10": 61,
+    "audienceAvg": 61,
+    "tomatometer": 54,
+    "reviews": 8552,
+    "runtime": "1h 45m",
+    "director": "Jeremy Zag",
+    "cast": [
+      "Anouck Hautbois",
+      "Bryce Papenbrook",
+      "Carrie Keranen"
+    ],
+    "synopsis": "Ordinary teenager Marinette's life in Paris goes superhuman when she becomes Ladybug. Bestowed with magical powers of creation, Ladybug must unite with her opposite, Cat Noir, to save Paris as a new villain unleashes chaos unto th...",
+    "posterGradient": "linear-gradient(135deg, #d93025 0%, #7f1d1d 100%)",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMzU5Yzg4OGMtZDVlMS00NjNiLWIxNTktYjExOTBiYzM5ZTNhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
+  },
+  {
+    "id": 8637,
+    "imdbId": "tt0112691",
+    "title": "Wallace & Gromit: A Close Shave",
+    "year": 1995,
+    "decade": "1990s",
+    "genre": "Animation",
+    "popcorn": null,
+    "imdbRaw": 8.1,
+    "imdb10": 81,
+    "audienceAvg": 81,
+    "tomatometer": 100,
+    "reviews": 48383,
+    "runtime": "31m",
+    "director": "Nick Park",
+    "cast": [
+      "Peter Sallis",
+      "Anne Reid",
+      "Justin Fletcher"
+    ],
+    "synopsis": "Wallace's whirlwind romance with the owner of the local wool shop puts his head in a spin; Gromit is framed for sheep-rustling in a fiendish criminal plot.",
+    "posterGradient": "linear-gradient(135deg, #e37400 0%, #7c2d12 100%)",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BM2M4ZmEzYzEtNjk0ZS00ODZkLTkxZjYtNTY4Njg2YjhhMWNkXkEyXkFqcGc@._V1_QL75_UY562_CR16,0,380,562_.jpg",
+    "lastHydrated": "2026-12-06"
   }
 ]
